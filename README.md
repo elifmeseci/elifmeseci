@@ -26,4 +26,3 @@
 [![Linkedin Badge](https://img.shields.io/badge/-LinkedIn-000000?style=flat&logo=Linkedin&logoColor=white&link=https://www.linkedin.com/in/elifmeseci/)](https://www.linkedin.com/in/elifmeseci/)
 [![Gmail Badge](https://img.shields.io/badge/-Gmail-000000?style=flat&logo=Gmail&logoColor=white&link=mailto:elif.meselif@gmail.com)](mailto:elif.meselif@gmail.com)
 
-<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs/?username=elifmeseci&layout=compact&hide=html" alt="elifmeseci"/></p>
