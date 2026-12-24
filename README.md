@@ -30,5 +30,4 @@ Developing scalable and clinically applicable AI systems for medical image under
 `Medical Image Segmentation` · `Self-Supervised Learning` · `Vision Transformers` · `3D Deep Learning` · `Scoliosis Analysis` · `Clinical AI Systems`
 
 ---
-
 </div>
