@@ -1,29 +1,60 @@
 ### Hi :wave: I'm Elif Meşeci
-## PhD Student, R&D Project Researcher and AI Specialist
+## PhD Student | R&D Project Researcher | AI Specialist
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=elifmeseci&color=yellow" alt="elifmeseci" /> </p>
+🏛️ Focus: Deep Learning for Medical Imaging  
+🧠 Specialization: 3D Segmentation · Self-Supervised Learning · Radiological AI Systems  
+
+---
+<p align="left"> <img src="https://komarev.com/ghpvc/?username=elifmeseci&color=yellow" alt="Profile views counter for elifmeseci, displayed as a yellow badge" />
+
+[![Google Scholar](https://img.shields.io/badge/Google%20Scholar-Profile-4285F4?logo=google-scholar&logoColor=white&style=flat)](https://scholar.google.com.tr/citations?user=b7GpaaQAAAAJ&hl=tr&oi=ao)
+[![Web of Science](https://img.shields.io/badge/Web%20of%20Science-Researcher-B31B1B?style=flat)](https://www.webofscience.com/wos/author/record/GZA-3908-2022)
+[![ORCID](https://img.shields.io/badge/ORCID-Profile-A6CE39?logo=orcid&logoColor=white&style=flat)](https://orcid.org/0000-0001-9645-7440)
+[![Scopus](https://img.shields.io/badge/Scopus-Author%20Profile-FF6C00?logo=elsevier&logoColor=white&style=flat)](https://www.scopus.com/authid/detail.uri?authorId=14519891200)
+</p> 
 
 -  ✨ I’m currently working as a Research Assistant at ZBEUN.
-- :telescope: My team: [Simurg AI](https://www.simurgai.com)
+- :telescope: Member of [Simurg AI Research Team](https://www.simurgai.com)
 - :seedling: I’m interested in Artificial Intelligence
 - :speech_balloon: Ask me about Deep Learning, Machine Learning,Computer Vision, Image Processing, Object Detection
-- :mailbox: How to reach me: elif.meseci@outlook.com
+- :mailbox: Contact: elif.meseci@outlook.com
 
-<p align="left"> <img src="https://www.vectorlogo.zone/logos/tensorflow/tensorflow-icon.svg" alt="tensorflow" width="40" height="40"/>
- <img src="https://www.vectorlogo.zone/logos/pytorch/pytorch-icon.svg" alt="pytorch" width="40" height="40"/>
- <img src="https://icongr.am/devicon/c-original.svg?size=128&color=currentColor" alt="c" width="40" height="40"/>
- <img src="https://icongr.am/devicon/csharp-original.svg?size=128&color=currentColor" alt="csharp" width="40" height="40"/>
- <img src="https://icongr.am/devicon/python-original.svg?size=128&color=currentColor" alt="python" width="40" height="40"/>
- <img src="https://icongr.am/devicon/git-original.svg?size=128&color=currentColor" alt="git" width="40" height="40"/> 
- <img src="https://icongr.am/devicon/react-original.svg?size=128&color=currentColor" alt="oracle" width="40" height="40"/>
- <img src="https://icongr.am/devicon/php-plain.svg?size=128&color=000000" alt="php" width="40" height="40"/> 
- <img src="https://icongr.am/devicon/java-original.svg?size=128&color=currentColor" alt="java" width="40" height="40"/>
- <img src="https://icongr.am/devicon/oracle-original.svg?size=128&color=currentColor" alt="oracle" width="40" height="40"/>
-</p>
 
-[![Kaggle Badge](https://img.shields.io/badge/-Kaggle-000000?style=flat&logo=Kaggle&logoColor=white&link=https://www.kaggle.com/elifmeseci/)](https://www.kaggle.com/elifmeseci/)
-[![Twitter Badge](https://img.shields.io/badge/-Twitter-000000?style=flat&labelColor=000000&logo=twitter&logoColor=white&link=https://twitter.com/elifmeseci)](https://twitter.com/elifmeseci)
-[![Linkedin Badge](https://img.shields.io/badge/-LinkedIn-000000?style=flat&logo=Linkedin&logoColor=white&link=https://www.linkedin.com/in/elifmeseci/)](https://www.linkedin.com/in/elifmeseci/)
-[![Gmail Badge](https://img.shields.io/badge/-Gmail-000000?style=flat&logo=Gmail&logoColor=white&link=mailto:elif.meselif@gmail.com)](mailto:elif.meselif@gmail.com)
 
-<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs/?username=elifmeseci&layout=compact&hide=html" alt="elifmeseci"/></p>
+[![Kaggle](https://img.shields.io/badge/Kaggle-111111?style=flat&logo=kaggle&logoColor=white)](https://www.kaggle.com/elifmeseci)
+[![Twitter](https://img.shields.io/badge/Twitter-111111?style=flat&logo=twitter&logoColor=white)](https://twitter.com/elifmeseci)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-111111?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/elifmeseci/)
+[![Gmail](https://img.shields.io/badge/Gmail-111111?style=flat&logo=gmail&logoColor=white)](mailto:elif.meselif@gmail.com)
+[![Google Scholar](https://img.shields.io/badge/Google%20Scholar-111111?style=flat&logo=google-scholar&logoColor=white)](https://scholar.google.com.tr/citations?user=b7GpaaQAAAAJ&hl=tr&oi=ao)
+[![Web of Science](https://img.shields.io/badge/Web%20of%20Science-111111?style=flat)](https://www.webofscience.com/wos/author/record/GZA-3908-2022)
+[![ORCID](https://img.shields.io/badge/ORCID-111111?style=flat&logo=orcid&logoColor=white)](https://orcid.org/0000-0001-9645-7440)
+[![Scopus](https://img.shields.io/badge/Scopus-111111?style=flat&logo=elsevier&logoColor=white)](https://www.scopus.com/authid/detail.uri?authorId=14519891200)
+
+<div align="center">
+
+
+
+### Research Summary
+Developing scalable and clinically applicable AI systems for medical image understanding, with emphasis on **3D volumetric segmentation**, **data-efficient learning**, and **radiology-driven decision support systems**.
+
+---
+
+### Selected Research Areas
+`Medical Image Segmentation` · `Self-Supervised Learning` · `Vision Transformers` · `3D Deep Learning` · `Scoliosis Analysis` · `Clinical AI Systems`
+
+---
+
+### Academic Profiles
+[![Google Scholar](https://img.shields.io/badge/Google%20Scholar-111111?style=flat&logo=google-scholar&logoColor=white)](https://scholar.google.com.tr/citations?user=b7GpaaQAAAAJ&hl=tr&oi=ao)
+[![ORCID](https://img.shields.io/badge/ORCID-111111?style=flat&logo=orcid&logoColor=white)](https://orcid.org/0000-0001-9645-7440)
+[![Web of Science](https://img.shields.io/badge/Web%20of%20Science-111111?style=flat)](https://www.webofscience.com/wos/author/record/GZA-3908-2022)
+[![Scopus](https://img.shields.io/badge/Scopus-111111?style=flat&logo=elsevier&logoColor=white)](https://www.scopus.com/authid/detail.uri?authorId=14519891200)
+
+---
+
+### Research & Development Profiles
+[![Kaggle](https://img.shields.io/badge/Kaggle-111111?style=flat&logo=kaggle&logoColor=white)](https://www.kaggle.com/elifmeseci)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-111111?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/elifmeseci/)
+[![Email](https://img.shields.io/badge/Contact-111111?style=flat&logo=gmail&logoColor=white)](mailto:elif.meselif@gmail.com)
+
+</div>
